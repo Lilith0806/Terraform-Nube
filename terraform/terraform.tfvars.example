@@ -1,0 +1,4 @@
+aws_region     = "us-east-1"
+project_name   = "parcial-cloud-601"
+github_repo_id = "TU_USUARIO_GITHUB/TU_REPOSITORIO"
+github_branch  = "main"
